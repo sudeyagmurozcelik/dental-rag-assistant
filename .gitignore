@@ -1,0 +1,8 @@
+.env
+Wheeler8.pdf
+chroma_db/
+venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
